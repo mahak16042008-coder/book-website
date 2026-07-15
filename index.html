@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Book - Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME PAGE - Book Introduction -->
+<div id="homePage">
+    <h1>My Awesome Book</h1>
+    <p>Learn how to code like a pro!</p>
+    
+    <p>This book will teach you:</p>
+    <ul>
+        <li>HTML - Build websites</li>
+        <li>CSS - Make things look nice</li>
+        <li>JavaScript - Make things interactive</li>
+    </ul>
+
+    <button onclick="showLogin()">Click Here to Login</button>
+</div>
+
+<!-- LOGIN PAGE - Hidden at first -->
+<div id="loginPage" style="display:none;">
+    <h2>Login</h2>
+    
+    <form>
+        <label>Email:</label>
+        <input type="email" id="emailInput" placeholder="your@email.com">
+        <br><br>
+        
+        <label>Password:</label>
+        <input type="password" id="passwordInput" placeholder="Your password">
+        <br><br>
+        
+        <input type="checkbox" id="rememberBox">
+        <label>Remember me</label>
+        <br><br>
+        
+        <button type="button" onclick="doLogin()">Login</button>
+        <button type="button" onclick="goHome()">Go Back</button>
+    </form>
+</div>
+
+<!-- BOOK SLIDES PAGE - Hidden at first -->
+<div id="bookSlides" style="display:none;">
+    <div class="slides-container">
+        <div class="slide-header">
+            <h2>My Awesome Book</h2>
+            <p class="page-number">Page <span id="currentPage">1</span> of <span id="totalPages">5</span></p>
+        </div>
+
+        <!-- Slide 1 -->
+        <div class="slide" id="slide1">
+            <div class="slide-content">
+                <div class="slide-image">
+                    <img src="https://images.unsplash.com/photo-1507842072343-583f20270319?w=250&h=350&fit=crop" alt="Chapter 1: Getting Started">
+                </div>
+                <div class="slide-text">
+                    <h3>Chapter 1: Getting Started</h3>
+                    <p><strong>Welcome to the world of web development!</strong></p>
+                    <p>In this chapter, you will learn the basics of HTML, CSS, and JavaScript.</p>
+                    <p><strong>Topics:</strong></p>
+                    <ul>
+                        <li>📌 What is HTML?</li>
+                        <li>🎨 What is CSS?</li>
+                        <li>⚡ What is JavaScript?</li>
+                    </ul>
+                    <p><em>Duration: 2 hours | Difficulty: Easy</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide" id="slide2" style="display:none;">
+            <div class="slide-content">
+                <div class="slide-image">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=250&h=350&fit=crop" alt="Chapter 2: HTML Basics">
+                </div>
+                <div class="slide-text">
+                    <h3>Chapter 2: HTML Basics</h3>
+                    <p><strong>HTML (HyperText Markup Language)</strong> is the foundation of web pages.</p>
+                    <p><strong>Key Concepts:</strong></p>
+                    <ul>
+                        <li>🏷️ Tags and Elements</li>
+                        <li>🎯 Attributes</li>
+                        <li>📄 Document Structure</li>
+                        <li>🔗 Common Tags (h1, p, button, form)</li>
+                    </ul>
+                    <p><em>Duration: 3 hours | Difficulty: Easy</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide" id="slide3" style="display:none;">
+            <div class="slide-content">
+                <div class="slide-image">
+                    <img src="https://images.unsplash.com/photo-1517694712203-c265a6859166?w=250&h=350&fit=crop" alt="Chapter 3: CSS Styling">
+                </div>
+                <div class="slide-text">
+                    <h3>Chapter 3: CSS Styling</h3>
+                    <p><strong>CSS (Cascading Style Sheets)</strong> makes your website look beautiful.</p>
+                    <p><strong>Topics Covered:</strong></p>
+                    <ul>
+                        <li>🎯 Selectors (class, id, element)</li>
+                        <li>🌈 Colors and Backgrounds</li>
+                        <li>✏️ Fonts and Text Styling</li>
+                        <li>📦 Box Model (padding, margin, border)</li>
+                    </ul>
+                    <p><em>Duration: 4 hours | Difficulty: Medium</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide" id="slide4" style="display:none;">
+            <div class="slide-content">
+                <div class="slide-image">
+                    <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=250&h=350&fit=crop" alt="Chapter 4: JavaScript Interactivity">
+                </div>
+                <div class="slide-text">
+                    <h3>Chapter 4: JavaScript Interactivity</h3>
+                    <p><strong>JavaScript</strong> makes your website interactive and dynamic.</p>
+                    <p><strong>Learn:</strong></p>
+                    <ul>
+                        <li>💾 Variables and Data Types</li>
+                        <li>⚙️ Functions and Events</li>
+                        <li>🔄 Conditionals and Loops</li>
+                        <li>🎮 DOM Manipulation</li>
+                    </ul>
+                    <p><em>Duration: 5 hours | Difficulty: Medium-Hard</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="slide" id="slide5" style="display:none;">
+            <div class="slide-content">
+                <div class="slide-image">
+                    <img src="https://images.unsplash.com/photo-1507842714382-8ded477a0e35?w=250&h=350&fit=crop" alt="Chapter 5: Advanced Topics">
+                </div>
+                <div class="slide-text">
+                    <h3>Chapter 5: Advanced Topics</h3>
+                    <p><strong>Now that you know the basics, explore advanced concepts!</strong></p>
+                    <p><strong>Next Steps:</strong></p>
+                    <ul>
+                        <li>🌐 APIs and Data Fetching</li>
+                        <li>🚀 Frameworks (React, Vue, Angular)</li>
+                        <li>💾 Database Integration</li>
+                        <li>🌍 Deployment and Publishing</li>
+                    </ul>
+                    <p><em>Duration: 6+ hours | Difficulty: Hard</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="slide-controls">
+            <button onclick="previousSlide()" id="prevBtn">← Previous</button>
+            <button onclick="nextSlide()" id="nextBtn">Next →</button>
+        </div>
+
+        <!-- Logout Button -->
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
